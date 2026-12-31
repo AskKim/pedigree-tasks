@@ -6,7 +6,7 @@
  * filter and print just their own building or assignment sheet.
  * PART 2 — FOR AI / DEVELOPERS: Zero DOM/React imports (WO-45).
  */
-import type { WorkspaceTask } from './models';
+import type { WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 
 export const TASK_ZONE_ALL = '__all__';
 export const TASK_ZONE_UNASSIGNED = '__unassigned__';

@@ -10,7 +10,7 @@
 import { ListChecks } from 'lucide-react';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
 import type { TasksScreenProps } from './shared';
-import { BackControl } from '../BackControl';
+import { BackControl } from '@askkim/pedigree-host/components/BackControl';
 import { TasksCsvImportCard } from '../tasks/TasksCsvImportCard';
 
 interface TasksHeaderSectionProps {

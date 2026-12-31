@@ -15,23 +15,23 @@ import {
   todayDateIso,
   linkedAnimalStatusLabel,
   type BreedingRecord,
-} from '../../domain/models';
-import type { BreedingTaskOutcomeUndo } from '../../domain/models/breedingOutcomePatch';
+} from '@askkim/pedigree-host/domain/models';
+import type { BreedingTaskOutcomeUndo } from '@askkim/pedigree-host/domain/models/breedingOutcomePatch';
 import { isBirthCheckTask, isPalpationTask, isWeaningTask } from '../../domain/taskMaster';
-import { RouteErrorBoundary, RouteLoadingFallback } from '@utils/lazyRoute';
+import { RouteErrorBoundary, RouteLoadingFallback } from '@askkim/pedigree-host/utils/lazyRoute';
 import { isAppRouteEnabled } from '@app/ModuleHider';
-import { HubCardHeader } from '../HubCardHeader';
+import { HubCardHeader } from '@askkim/pedigree-host/components/HubCardHeader';
 import { SpeciesTaskListPrintButton } from '../speciesDashboard/SpeciesTaskListPrintButton';
 import { NewTaskForm } from '../speciesDashboard/NewTaskForm';
 import { BirthCheckoffTray, TaskQuickCheckoff, WeaningTray } from '../speciesDashboard/TaskCheckoffTray';
 import { TaskRowActions, TaskRowHeader } from '../speciesDashboard/TaskRowChrome';
-import { SaveFailureNotice } from '../SaveFailureNotice';
-import { ActionNotice } from '../ActionNotice';
+import { SaveFailureNotice } from '@askkim/pedigree-host/components/SaveFailureNotice';
+import { ActionNotice } from '@askkim/pedigree-host/components/ActionNotice';
 import { localSaveNotice } from '../../app/localSaveNotice';
 import { GanttChart, List, Plus } from 'lucide-react';
-import type { SpeciesHubBlockId } from '../../domain/models';
-import type { SpeciesHubBlockDeps, HubDragProps, SpeciesHubTaskState } from './shared';
-import { SHARED_CLASS_2, SHARED_CLASS_3, SHARED_CLASS_4, SHARED_CLASS_5, SHARED_CLASS_7 } from './shared';
+import type { SpeciesHubBlockId } from '@askkim/pedigree-host/domain/models';
+import type { SpeciesHubBlockDeps, HubDragProps, SpeciesHubTaskState } from '@askkim/pedigree-host/components/speciesHubBlocks/shared';
+import { SHARED_CLASS_2, SHARED_CLASS_3, SHARED_CLASS_4, SHARED_CLASS_5, SHARED_CLASS_7 } from '@askkim/pedigree-host/components/speciesHubBlocks/shared';
 
 function outcomeBeforeCheckoff(breeding: BreedingRecord): BreedingTaskOutcomeUndo {
   return {

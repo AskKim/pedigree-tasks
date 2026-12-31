@@ -11,10 +11,10 @@ import { CheckCircle2, Circle, Edit3, Trash2 } from 'lucide-react';
 import { lazy, Suspense, type Dispatch, type RefObject, type SetStateAction } from 'react';
 import type { useActionNotice } from '@utils/useActionNotice';
 import type { useVirtualWindow } from '@utils/useVirtualWindow';
-import { ActionNotice } from '../ActionNotice';
+import { ActionNotice } from '@askkim/pedigree-host/components/ActionNotice';
 import { canSnoozeTask } from '../../domain/taskSnooze';
 import { normalizeTaskZone } from '../../domain/taskZoneFilter';
-import type { WorkspaceTask } from '../../domain/models';
+import type { WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import { dueLabel, dueTone, statusWordFor, type TaskFilter } from './shared';
 
 // WO-83: the repeat badge is lazy-loaded so its UI stays off the service-worker precache.

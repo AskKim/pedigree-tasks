@@ -9,9 +9,9 @@
  */
 import type { Dispatch, FormEvent, RefObject, SetStateAction } from 'react';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import type { Animal, TaskCategory, TaskPriority } from '../../domain/models';
+import type { Animal, TaskCategory, TaskPriority } from '@askkim/pedigree-host/domain/models';
 import { NewTaskForm } from '../speciesDashboard/NewTaskForm';
-import { SaveFailureNotice } from '../SaveFailureNotice';
+import { SaveFailureNotice } from '@askkim/pedigree-host/components/SaveFailureNotice';
 interface TaskFormSectionProps {
   showForm: boolean;
   speciesProfile: ActiveSpeciesData['speciesProfile'];

@@ -13,8 +13,8 @@
  */
 
 import type { ComponentProps } from 'react';
-import { lazyNamedRoute } from '@utils/lazyRoute';
-import type { RouteRenderContext, RouteView } from './types';
+import { lazyNamedRoute } from '@askkim/pedigree-host/utils/lazyRoute';
+import type { RouteRenderContext, RouteView } from '@askkim/pedigree-host/components/routes/types';
 
 const TasksScreen = lazyNamedRoute<
   ComponentProps<typeof import('../TasksScreen')['TasksScreen']>

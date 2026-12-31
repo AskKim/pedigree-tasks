@@ -16,7 +16,7 @@ import {
   PALPATION_RESULTS,
   formatReadableDate,
   type PalpationResult,
-} from '../../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 
 const SHARED_CLASS_1 = 'w-full min-h-[36px] px-2 py-1 rounded-lg bg-[var(--workspace-surface)] border border-[var(--workspace-border)] font-mono tabular-nums';
 const SHARED_CLASS_2 = 'block text-[11px] text-[var(--workspace-muted)] mb-1';

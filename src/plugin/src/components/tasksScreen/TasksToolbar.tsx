@@ -9,9 +9,9 @@
  */
 import type { Dispatch, RefObject, SetStateAction } from 'react';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import type { WorkspaceSettings, WorkspaceTask } from '../../domain/models';
+import type { WorkspaceSettings, WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import type { SeasonalPackId } from '../../domain/seasonalTaskPacks';
-import { BreedingTickSheetPrintButton } from '../breeding/BreedingTickSheetPrintButton';
+import { BreedingTickSheetPrintButton } from '@askkim/pedigree-host/components/breeding/BreedingTickSheetPrintButton';
 import { TasksPrintButton } from '../tasks/TasksPrintButton';
 import { FILTERS, type TaskFilter } from './shared';
 interface TasksToolbarProps {

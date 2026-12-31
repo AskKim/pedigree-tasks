@@ -29,7 +29,7 @@ import {
   SpeciesMilestoneTemplate,
   SpeciesProfile,
   YMD_DATE,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 
 interface ResolvedBreedSchedule {
   profile: SpeciesProfile;

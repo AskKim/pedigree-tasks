@@ -20,7 +20,7 @@ import {
   type SpeciesProfile,
   type TaskCategory,
   type TaskPriority,
-} from '../../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 
 // WO-83: the repeat selector is lazy-loaded so its UI stays off the service-worker precache.
 const RepeatSelect = lazy(() =>

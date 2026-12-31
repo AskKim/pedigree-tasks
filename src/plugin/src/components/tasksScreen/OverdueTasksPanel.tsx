@@ -8,7 +8,7 @@
  * Moved out of `TasksScreen.tsx` unchanged; presentational, driven by the screen's state and handlers.
  */
 import type { Dispatch, RefObject, SetStateAction } from 'react';
-import { formatReadableDate, type WorkspaceTask } from '../../domain/models';
+import { formatReadableDate, type WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 interface OverdueTasksPanelProps {
   snoozableOverdueTasks: WorkspaceTask[];
   tomorrowIso: string | null;

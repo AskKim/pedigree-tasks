@@ -12,9 +12,9 @@
  */
 
 import { useMemo } from 'react';
-import type { Animal, WorkspaceSettings, WorkspaceTask } from '../../domain/models';
+import type { Animal, WorkspaceSettings, WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import { buildTasksScreenPrintHtml } from '../../domain/tasksScreenPrint';
-import { PrintPreviewButton } from '../PrintPreviewButton';
+import { PrintPreviewButton } from '@askkim/pedigree-host/components/PrintPreviewButton';
 
 interface TasksPrintButtonProps {
   /** The tasks the screen is showing, already filtered and sorted. */

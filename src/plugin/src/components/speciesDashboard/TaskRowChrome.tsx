@@ -11,7 +11,7 @@
 
 import type { ReactNode } from 'react';
 import { CalendarPlus, CheckSquare, Link2, Square, Trash2 } from 'lucide-react';
-import { formatReadableDate, type WorkspaceTask } from '../../domain/models';
+import { formatReadableDate, type WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 
 interface TaskRowHeaderProps {
   task: WorkspaceTask;

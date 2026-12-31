@@ -21,13 +21,13 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import { countOpenTasks, formatReadableDate, generateUuid, isTaskOpen, linkedAnimalStatusLabel, type TaskCategory, type TaskPriority, type WorkspaceSettings, type WorkspaceTask } from '../../domain/models';
+import { countOpenTasks, formatReadableDate, generateUuid, isTaskOpen, linkedAnimalStatusLabel, type TaskCategory, type TaskPriority, type WorkspaceSettings, type WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import { computeNextChoreDueIso, readRecurringChoreDaysMap, setTaskRecurrenceDays, shouldQueueNextChore } from '../../domain/recurringChore';
 import { selectOutdatedTasks } from '../../domain/taskMaster';
 import { addLocalIsoDays, listOverdueTasks } from '../../domain/taskSnooze';
-import { formatPairingLabel } from '../../domain/pairingLabel';
+import { formatPairingLabel } from '@askkim/pedigree-host/domain/pairingLabel';
 import { useDefaultDateIso, useTodayDateIso } from '../../hooks/useTodayDateIso';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/pedigree-host/utils/useAsyncSubmitLock';
 import { useVirtualWindow } from '@utils/useVirtualWindow';
 import { useActionNotice } from '@utils/useActionNotice';
 import { localSaveNotice } from '../../app/localSaveNotice';

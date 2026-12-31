@@ -8,7 +8,7 @@
  * Moved out of `TasksScreen.tsx` unchanged; presentational, driven by the screen's state and handlers.
  */
 import type { Dispatch, RefObject, SetStateAction } from 'react';
-import { formatReadableDate } from '../../domain/models';
+import { formatReadableDate } from '@askkim/pedigree-host/domain/models';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
 import type { SeasonalPackDef, SeasonalPackId, SeasonalPackPlan } from '../../domain/seasonalTaskPacks';
 interface SeasonalChecklistPanelProps {

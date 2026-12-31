@@ -9,8 +9,8 @@
  */
 
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import type { WorkspaceSettings, WorkspaceTask, TaskCategory, TaskPriority } from '../../domain/models';
-import { formatReadableDate } from '../../domain/models';
+import type { WorkspaceSettings, WorkspaceTask, TaskCategory, TaskPriority } from '@askkim/pedigree-host/domain/models';
+import { formatReadableDate } from '@askkim/pedigree-host/domain/models';
 
 export type TaskFilter = 'open' | 'done' | 'all';
 

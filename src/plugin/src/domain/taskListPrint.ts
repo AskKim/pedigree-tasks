@@ -27,8 +27,8 @@ import {
   todayDateIso,
   type TaskPriority,
   type WorkspaceTask,
-} from './models';
-import { buildPrintFileName, computePrintPageBox } from './printPageBox';
+} from '@askkim/pedigree-host/domain/models';
+import { buildPrintFileName, computePrintPageBox } from '@askkim/pedigree-host/domain/printPageBox';
 
 /** The app name in the footer, so a page found later can be dated and traced. */
 const TASK_LIST_PRINT_APP_NAME = 'The Free Pedigree Project';

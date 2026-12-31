@@ -17,7 +17,7 @@
  * the implied one. The plan splits the implied chores into `create` and `linked`, and the store's
  * cascade applies the same rule when the import writes, so the review's promise and the write agree.
  */
-import type { BreedingRecord, SpeciesProfile, WorkspaceTask } from './models';
+import type { BreedingRecord, SpeciesProfile, WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import { findCoveringTask, generateCascadedTasksForBreeding } from './taskMaster';
 
 /** A chore the keeper already has, which the row links to instead of adding a second. */

@@ -12,9 +12,9 @@
 
 import { Printer } from 'lucide-react';
 import { ComponentProps, Suspense, useMemo, useState } from 'react';
-import type { SpeciesProfile, WorkspaceSettings, WorkspaceTask } from '../../domain/models';
+import type { SpeciesProfile, WorkspaceSettings, WorkspaceTask } from '@askkim/pedigree-host/domain/models';
 import { buildTaskListPrintHtml } from '../../domain/taskListPrint';
-import { InlineChunkBoundary, retryableLazyNamedRoute } from '@utils/lazyRoute';
+import { InlineChunkBoundary, retryableLazyNamedRoute } from '@askkim/pedigree-host/utils/lazyRoute';
 
 const PrintPreviewModal = retryableLazyNamedRoute<
   ComponentProps<typeof import('../PrintPreviewModal')['PrintPreviewModal']>

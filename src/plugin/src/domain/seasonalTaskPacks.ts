@@ -10,9 +10,9 @@
  * `TaskPriority` unions from `src/domain/models/primitives.ts` and strict `Date.UTC` date math.
  */
 
-import { isSameSpecies } from './models/helpers';
-import type { WorkspaceTask } from './models/herdRecords';
-import type { TaskCategory, TaskPriority } from './models/primitives';
+import { isSameSpecies } from '@askkim/pedigree-host/domain/models/helpers';
+import type { WorkspaceTask } from '@askkim/pedigree-host/domain/models/herdRecords';
+import type { TaskCategory, TaskPriority } from '@askkim/pedigree-host/domain/models/primitives';
 
 export type SeasonalPackId =
   | 'winter-freeze'
