@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-tasks',
-  version: '0.1.0-alpha.3',
+  version: '0.1.0-alpha.4',
   moduleId: 'tasks',
   kind: 'route-cluster',
   title: 'Pedigree Tasks Plugin',

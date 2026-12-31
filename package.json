@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-tasks",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Species task list route, hub task block, print helpers, CSV import, snooze/zone filters, and seasonal task packs for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
