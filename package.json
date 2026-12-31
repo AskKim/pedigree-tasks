@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-tasks",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Species task list route, hub task block, print helpers, CSV import, snooze/zone filters, and seasonal task packs for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,19 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./RecurringChoreControls": {
+      "types": "./src/plugin/src/components/tasksScreen/RecurringChoreControls.tsx",
+      "import": "./src/plugin/src/components/tasksScreen/RecurringChoreControls.tsx"
+    },
+    "./recurringChore": {
+      "types": "./src/plugin/src/domain/recurringChore.ts",
+      "import": "./src/plugin/src/domain/recurringChore.ts"
+    },
+    "./taskSnooze": {
+      "types": "./src/plugin/src/domain/taskSnooze.ts",
+      "import": "./src/plugin/src/domain/taskSnooze.ts"
+    }
   },
   "files": [
     "dist",
