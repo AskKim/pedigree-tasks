@@ -6,7 +6,7 @@ Species task list route, hub task block, print helpers, CSV import, snooze/zone 
 - **Module ID:** `tasks`
 - **Default status:** `hidden`
 - **License:** `AGPL-3.0-or-later` (dual-licensed with `Apache-2.0`; see `NOTICE`)
-- **Source files:** 29 files under `src/plugin/`
+- **Source files:** 30 files under `src/plugin/`
 
 ## Notes
 

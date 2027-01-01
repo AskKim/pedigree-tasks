@@ -30,6 +30,7 @@ import {
   SpeciesProfile,
   YMD_DATE,
 } from '@askkim/pedigree-host/domain/models';
+import { normalizeTaskTitleForMatch } from './taskTitleMatch';
 
 interface ResolvedBreedSchedule {
   profile: SpeciesProfile;
@@ -260,13 +261,13 @@ export function findCoveringTask(
   const date = implied.dueDateIso;
   if (!date) return null;
   const animalName = (implied.linkedAnimalName || '').trim().toLowerCase();
-  const impliedTitle = (implied.title || '').trim().toLowerCase();
+  const impliedTitle = normalizeTaskTitleForMatch(implied.title);
   for (const task of existing) {
     if (task.dueDateIso !== date) continue;
     const sameAnimal =
       Boolean(implied.linkedAnimalId) && task.linkedAnimalId === implied.linkedAnimalId;
     const nameInTitle = animalName.length > 0 && (task.title || '').toLowerCase().includes(animalName);
-    const sameTitle = impliedTitle.length > 0 && (task.title || '').trim().toLowerCase() === impliedTitle;
+    const sameTitle = impliedTitle.length > 0 && normalizeTaskTitleForMatch(task.title) === impliedTitle;
     if (sameAnimal || nameInTitle || sameTitle) return task;
   }
   return null;

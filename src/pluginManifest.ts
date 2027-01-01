@@ -35,7 +35,7 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
     '@utils/useAsyncSubmitLock',
     '@utils/useVirtualWindow',
   ]),
-  sourceFileCount: 29,
+  sourceFileCount: 30,
   sourceFiles: Object.freeze([
     'src/components/TasksScreen.tsx',
     'src/components/routes/tasks.tsx',
@@ -63,6 +63,7 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
     'src/domain/seasonalTaskPacks.ts',
     'src/domain/taskListPrint.ts',
     'src/domain/taskMaster.ts',
+    'src/domain/taskTitleMatch.ts',
     'src/domain/taskSnooze.ts',
     'src/domain/taskZoneFilter.ts',
     'src/domain/tasksScreenPrint.ts',

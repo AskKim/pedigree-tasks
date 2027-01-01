@@ -68,7 +68,7 @@
   "scripts": {
     "typecheck": "tsc -p tsconfig.build.json --noEmit",
     "build": "tsc -p tsconfig.build.json",
-    "test": "node --test test/manifest.test.mjs",
+    "test": "node --test test/manifest.test.mjs test/speciesTag.test.mjs",
     "pack:check": "npm pack --dry-run",
     "verify": "npm run typecheck && npm run build && npm run test && npm run pack:check"
   }

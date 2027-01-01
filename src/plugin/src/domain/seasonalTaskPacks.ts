@@ -13,6 +13,7 @@
 import { isSameSpecies } from '@askkim/pedigree-host/domain/models/helpers';
 import type { WorkspaceTask } from '@askkim/pedigree-host/domain/models/herdRecords';
 import type { TaskCategory, TaskPriority } from '@askkim/pedigree-host/domain/models/primitives';
+import { normalizeTaskTitleForMatch } from './taskTitleMatch';
 
 export type SeasonalPackId =
   | 'winter-freeze'
@@ -105,7 +106,7 @@ export const SEASONAL_TASK_PACKS: readonly SeasonalPackDef[] = [
 const STRICT_YMD = /^(\d{4})-(\d{2})-(\d{2})$/;
 
 function normalizeTitle(title: string): string {
-  return typeof title === 'string' ? title.trim().toLowerCase().replace(/\s+/g, ' ') : '';
+  return typeof title === 'string' ? normalizeTaskTitleForMatch(title).replace(/\s+/g, ' ') : '';
 }
 
 function parseStrictYmd(todayIso: string): { year: number; month: number; day: number } | null {
